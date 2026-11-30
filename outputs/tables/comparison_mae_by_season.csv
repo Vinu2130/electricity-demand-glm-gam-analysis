@@ -1,0 +1,9 @@
+model,Winter,Pre-monsoon,Monsoon,Post-monsoon
+OLS (linear),9.18,20.22,30.03,13.91
+OLS (quadratic temp),8.31,18.61,27.42,11.38
+Gaussian GLM (log),11.04,15.42,24.09,12.24
+Gamma GLM (log),10.39,17.83,27.81,12.62
+"Gamma GLM (log, quadratic temp)",9.77,15.51,24.47,10.51
+Gaussian GAM,6.81,21.27,27.97,9.14
+Gamma GAM (log),8.41,19.48,25.86,8.28
+XGBoost,8.51,18.56,19.79,9.63

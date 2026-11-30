@@ -1,0 +1,15 @@
+model,split,MAE,RMSE,R2,MAPE_%,Bias
+OLS (temperature only),validation,21.1581,25.4771,0.1623,12.6968,19.5462
+OLS (temperature only),test,34.0264,39.8195,-0.2686,18.8335,33.7647
+OLS (linear),validation,12.4696,14.9129,0.713,8.252,1.2978
+OLS (linear),test,17.8174,22.606,0.5911,9.8158,12.2116
+OLS (quadratic temp),validation,11.5783,13.7056,0.7576,7.6621,1.6666
+OLS (quadratic temp),test,16.0065,19.8325,0.6853,8.7917,11.9277
+Gaussian GLM (identity),validation,12.4696,14.9129,0.713,8.252,1.2978
+Gaussian GLM (identity),test,17.8174,22.606,0.5911,9.8158,12.2116
+Gaussian GLM (log),validation,10.7546,13.1484,0.7769,7.3075,-1.3549
+Gaussian GLM (log),test,15.4419,18.8405,0.716,8.7828,10.2703
+Gamma GLM (log),validation,11.41,13.7529,0.7559,7.5635,0.8878
+Gamma GLM (log),test,16.8026,20.7782,0.6546,9.3407,12.398
+"Gamma GLM (log, quadratic temp)",validation,10.5291,12.5904,0.7954,6.9581,1.3445
+"Gamma GLM (log, quadratic temp)",test,14.8085,17.9972,0.7409,8.2898,11.8837

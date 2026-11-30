@@ -1,0 +1,4 @@
+model,MU gain 20→30 °C (2014 level),MU gain 20→30 °C (2022 level)
+Gaussian GLM (identity),31.1,31.1
+Gaussian GLM (log),34.5,43.4
+Gamma GLM (log),30.3,37.2

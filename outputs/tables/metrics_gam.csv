@@ -1,0 +1,7 @@
+model,split,MAE,RMSE,R2,MAPE_%,Bias,edof
+Gaussian GAM,validation,10.2378,12.1684,0.8089,6.7166,1.458,49.7271
+Gaussian GAM,test,15.8806,20.9471,0.649,8.4185,13.5167,51.5787
+Gamma GAM (log),validation,8.8481,10.6729,0.853,5.8075,0.6665,59.1156
+Gamma GAM (log),test,15.2534,19.525,0.695,8.2047,13.8578,61.1043
+Gaussian GAM (linear temp),validation,11.0271,13.1506,0.7768,7.1913,1.8932,41.7927
+Gaussian GAM (linear temp),test,16.4209,21.3578,0.635,8.8601,12.3767,43.3667
