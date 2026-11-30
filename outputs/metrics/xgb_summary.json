@@ -1,0 +1,17 @@
+{
+  "max_depth": 3,
+  "n_trees": 681,
+  "shap_base_value": 137.2510986328125,
+  "shap_vs_gam_temperature_corr": 0.9857931770257876,
+  "shap_vs_gam_temperature_rmsd": 6.298895304634846,
+  "mean_abs_shap": {
+    "temp_mean_C": 16.16550636291504,
+    "trend_years": 9.092726707458496,
+    "dayofyear": 2.9453611373901367,
+    "dayofweek": 1.9890025854110718,
+    "dewpoint_depression_C": 1.217149257659912,
+    "lockdown": 1.0266871452331543,
+    "solar_mean_Wm2": 0.748585045337677,
+    "wind_speed_mean": 0.47956568002700806
+  }
+}

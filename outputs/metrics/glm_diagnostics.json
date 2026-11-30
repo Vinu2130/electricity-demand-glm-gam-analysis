@@ -1,0 +1,15 @@
+{
+  "ols_train": {
+    "durbin_watson": 0.33508524100198356,
+    "lag1_autocorr": 0.8324021112330142,
+    "ljung_box_lag7_p": 0.0,
+    "breusch_pagan_p": 1.6157540496466526e-25
+  },
+  "gamma_glm_trainval_deviance": {
+    "durbin_watson": 0.3317734473799275,
+    "lag1_autocorr": 0.8339630538317632,
+    "ljung_box_lag7_p": 0.0
+  },
+  "variance_loglog_slope": 0.5138800257803855,
+  "quadratic_vertex_C": 16.639059195601185
+}

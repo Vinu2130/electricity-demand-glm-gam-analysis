@@ -1,0 +1,11 @@
+{
+  "energy_rows_after_dedup": 3900,
+  "weather_rows": 16554,
+  "energy_dates_without_weather": 1,
+  "merged_rows": 3899,
+  "rows_dropped_missing_core_weather": 2,
+  "final_rows": 3897,
+  "duplicated_dates_after_merge": 0,
+  "start": "2013-01-01",
+  "end": "2024-04-25"
+}

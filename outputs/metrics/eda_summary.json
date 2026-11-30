@@ -1,0 +1,15 @@
+{
+  "rows": 3897,
+  "start": "2013-01-01",
+  "end": "2024-04-25",
+  "target_mean_MU": 141.92052861175264,
+  "target_min_MU": 51.5,
+  "target_max_MU": 251.8,
+  "target_skewness": 0.7314047533653582,
+  "corr_temp_mean": 0.6826220029269262,
+  "quadratic_vertex_C_normalised": 17.236080200321275,
+  "winter_corr_temp_vs_normalised": 0.3849667194999051,
+  "annual_mean_2013": 118.83210332103322,
+  "annual_mean_2023": 175.62472527472528,
+  "sunday_ratio": 0.9538057111549159
+}

@@ -1,0 +1,9 @@
+{
+  "best_test_model": "XGBoost",
+  "best_test_MAE": 13.907370381196582,
+  "best_test_RMSE": 17.520705234098077,
+  "best_test_R2": 0.7544021978077837,
+  "best_val_model": "Gamma GAM (log)",
+  "best_val_MAE": 8.8481,
+  "best_val_R2": 0.853
+}

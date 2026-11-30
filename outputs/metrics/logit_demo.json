@@ -1,0 +1,11 @@
+{
+  "event_rate_train": 0.34533227848101267,
+  "event_rate_test": 0.35555555555555557,
+  "lpm_test_preds_below_0": 111,
+  "lpm_test_preds_above_1": 0,
+  "lpm_test_auc": 0.9863930830442766,
+  "logit_test_auc": 0.9863930830442766,
+  "lpm_test_brier": 0.09790141907125924,
+  "logit_test_brier": 0.05154056089467298,
+  "logit_odds_ratio_per_C": 2.5911478317779753
+}
