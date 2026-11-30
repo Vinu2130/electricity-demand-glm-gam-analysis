@@ -47,8 +47,11 @@ Run the notebooks in numerical order.
 
 ## Team
 Mantej Singh Sohi - Problem formulation, model selection
+
 Shanmukh Villuri - experimental analysis and report preparation
+
 Soumya Kanta Das - Data collection and implementation
+
 P. Vasundhara Vinuthna - Research direction, comparative evaluation, interpretation of results, and final project integration.
 
 
